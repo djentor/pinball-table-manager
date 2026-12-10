@@ -372,3 +372,10 @@ select.cell { appearance: none; cursor: pointer; }
 .linked-item { display: flex; align-items: flex-start; gap: var(--s1); padding: var(--s0) 0; }
 .linked-actions { display: flex; gap: var(--s1); flex-wrap: wrap; align-items: center; }
 .linked-actions select.input { width: auto; flex: 1; min-width: 200px; height: 32px; }
+
+/* ---------- sign-in (GitHub Pages mode) ---------- */
+.signin { max-width: 560px; margin: var(--s8) auto 0; }
+.signin h1 { margin-bottom: var(--s1); }
+.signin-form { margin-top: var(--s4); display: flex; flex-direction: column; gap: var(--s2); }
+.signin-form .btn { align-self: flex-start; }
+.signin-err { color: var(--danger); }

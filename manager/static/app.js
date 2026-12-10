@@ -26,7 +26,23 @@
   // ---------- helpers ----------
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const money = (n) => "$" + Number(n || 0).toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 2 });
-  const fileUrl = (p) => "/files/" + String(p).split("/").map(encodeURIComponent).join("/");
+  // In browser-only mode (GitHub Pages) images come from the private repo, so they're marked
+  // with #gh: and swapped for blob URLs once they're in the page.
+  const fileUrl = (p) => (state.gh ? "#gh:" : "files/") + String(p).split("/").map(encodeURIComponent).join("/");
+  const ghPath = (u) => decodeURIComponent(String(u).slice(4));
+  async function resolveGhImages(root = document) {
+    if (!state.gh) return;
+    root.querySelectorAll('img[src^="#gh:"]').forEach(async (img) => {
+      const src = img.getAttribute("src");
+      img.setAttribute("src", "data:image/gif;base64,R0lGODlhAQABAAAAACw=");
+      try { img.src = await window.TM_GH.fileObjectUrl(ghPath(src)); }
+      catch { img.dispatchEvent(new Event("error")); }
+    });
+  }
+  async function openFile(u) {
+    if (!state.gh) return window.open(u, "_blank");
+    try { window.open(await window.TM_GH.fileObjectUrl(ghPath(u)), "_blank"); } catch (e) { toast("Couldn't load that file", true); }
+  }
   const slug = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
   const today = () => new Date().toISOString().slice(0, 10);
   const host = (u) => { try { return new URL(u).host.replace(/^www\./, ""); } catch { return ""; } };
@@ -34,7 +50,14 @@
   const fmtSize = (b) => b > 1e6 ? (b / 1e6).toFixed(1) + " MB" : Math.max(1, Math.round(b / 1e3)) + " KB";
 
   async function api(path, opts = {}) {
-    const res = await fetch("/api/" + path, {
+    if (state.gh) {
+      try { return await window.TM_GH.handle(opts.method || "GET", path, opts.body); }
+      catch (e) {
+        if (e.status === 401) { window.TM_GH.signInScreen(() => location.reload(), e.message); }
+        throw e;
+      }
+    }
+    const res = await fetch("api/" + path, {
       method: opts.method || "GET",
       headers: opts.body ? { "Content-Type": "application/json" } : {},
       body: opts.body ? JSON.stringify(opts.body) : undefined,
@@ -564,7 +587,7 @@
     el.querySelectorAll("[data-atype]").forEach((b) => b.addEventListener("click", () => { state.assetFilter = b.dataset.atype; drawAssets(el); }));
     el.querySelectorAll("[data-asset]").forEach((b) => b.addEventListener("click", () => {
       const a = assets.find((x) => x.path === b.dataset.asset);
-      if (canOpen() && a && a.source === "local") openPath(a.path, true); else window.open(fileUrl(b.dataset.asset), "_blank");
+      if (canOpen() && a && a.source === "local") openPath(a.path, true); else openFile(fileUrl(b.dataset.asset));
     }));
   }
 
@@ -890,9 +913,36 @@
   }
 
   // ---------- boot ----------
+  // Served by server.py (Mac or Cloud Run) or as a static page (GitHub Pages)?
+  async function detectMode() {
+    try {
+      const r = await fetch("api/info", { cache: "no-store" });
+      if (r.ok && (r.headers.get("content-type") || "").includes("json")) return false;
+    } catch { /* no server */ }
+    return !!window.TM_GH;
+  }
+  // Swap #gh: image placeholders whenever new content lands in the page.
+  new MutationObserver((muts) => { if (state.gh) muts.forEach((m) => m.addedNodes.forEach((n) => n.nodeType === 1 && resolveGhImages(n))); })
+    .observe(document.body, { childList: true, subtree: true });
+
+  (async () => {
+    state.gh = await detectMode();
+    if (state.gh) {
+      const out = document.getElementById("signOut");
+      if (out) { out.hidden = false; out.onclick = () => window.TM_GH.signOut(); }
+      if (!window.TM_GH.hasToken()) {
+        window.TM_GH.signInScreen(() => location.reload());
+        return;
+      }
+    }
+    boot();
+  })();
+
+  function boot() {
   window.addEventListener("hashchange", route);
   api("info").then((info) => {
     state.info = info;
-    document.getElementById("rootPath").textContent = (info.backend === "github" ? "Synced to " : "") + info.root + (info.user ? `\n${info.user}` : "");
+    document.getElementById("rootPath").textContent = (String(info.backend).startsWith("github") ? "Synced to " : "") + info.root + (info.user ? `\n${info.user}` : "");
   }).catch(() => {}).finally(() => { loadPlanner().catch(() => {}); route(); });
+  }
 })();

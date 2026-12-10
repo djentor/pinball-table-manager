@@ -20,5 +20,5 @@ is a commit here, so you get full history, and any Claude chat can edit the same
 Each game's code lives in its own repo (the IT table uses `djentor/pin-base`).
 Big files (STLs, art, video) stay on the Mac's PINBALL drive.
 
-- Hosting on Google Cloud Run: see [DEPLOY.md](DEPLOY.md).
+- Hosting (GitHub Pages): see [DEPLOY.md](DEPLOY.md).
 - Running on the Mac: see [manager/README.md](manager/README.md).

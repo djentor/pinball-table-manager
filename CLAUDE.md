@@ -1,6 +1,6 @@
 # Notes for Claude: Table Manager repo
 
-This repo is the source of truth for the Table Manager's data. The hosted app commits every edit
+This repo is the source of truth for the Table Manager's data. The web app (GitHub Pages) commits every edit
 here. When Mat asks you to add notes, tasks, parts or modes, edit these YAML files and commit
 (pull first; the app may have committed since). Keep YAML valid and keep keys in these shapes.
 
