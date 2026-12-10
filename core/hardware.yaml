@@ -1,0 +1,9 @@
+items:
+- {name: CobraPin controller, category: Electronics, vendor: CobraPin, url: '', unit_cost: null, qty: 1, status: owned, part_no: '', notes: 'OPP firmware on two STM32s. Uses MPF opp platform.'}
+- {name: 8-ball trough, category: Lower third, vendor: Pinball Life, url: '', unit_cost: null, qty: 1, status: owned, part_no: PBL-100-0016-00, notes: ''}
+- {name: WPC flipper assembly, category: Lower third, vendor: Pinball Life, url: '', unit_cost: null, qty: 2, status: owned, part_no: A-15205-L / A-15205-R, notes: 'One left and one right in use (Mat owns 2 of each).'}
+- {name: Matrix Elite flipper bats (top screw), category: Lower third, vendor: Precision Pinball, url: '', unit_cost: null, qty: 2, status: to buy, part_no: '', notes: ''}
+- {name: Auto launcher, category: Lower third, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: A-14525, notes: Williams style auto launch, right side.}
+- {name: Trough VUK, category: Lower third, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: '', notes: 'At the far end of the trough cutout.'}
+- {name: Slingshot assemblies, category: Lower third, vendor: '', url: '', unit_cost: null, qty: 2, status: to buy, part_no: '', notes: ''}
+- {name: 'Mech plate, 1/8 in metal', category: Cabinet, vendor: '', url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: 'Cut from dxf/mech_plate.dxf.'}

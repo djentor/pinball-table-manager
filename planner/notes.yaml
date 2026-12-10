@@ -1,0 +1,146 @@
+notes:
+- id: n-001
+  title: Ideas saved for a future table
+  table: ''
+  tags:
+  - ideas
+  - mechs
+  created: '2026-12-02'
+  updated: '2026-12-02'
+  body: '- Cistern spiral lift with a 5-ball lock (pulled from the IT table).
+
+    - Floating souls mech.
+
+    - Pepper''s ghost micro projector boss toy (from the VPX table thread).'
+- id: n-002
+  title: Bowers gang lower third
+  table: it-derry
+  tags:
+  - rules
+  - lower third
+  created: '2026-12-02'
+  updated: '2026-12-02'
+  body: 'Slings count "rocks" in a Bowers gang rock fight meter that adds a ball save when full. Open
+    question: keep it as art plus the meter, or make it a real feature?'
+- id: n-mxdzwzix9dz
+  title: Deadlights Mouth
+  body: Bust/head with open mouth behind house. 3 balls into house door to lock in mouth, then house splits
+    open and pennywise head pops out and shots out the 3 balls. Starts mode, get shot(s) in mouth to defeat.
+  table: it-derry
+  tags: []
+  created: '2026-12-08'
+  updated: '2026-12-08'
+- id: n-003
+  title: 'Bev''s bathroom: invisible UV blood'
+  table: it-derry
+  tags:
+  - art
+  - lighting
+  - Bev
+  - UV
+  created: '2026-12-08'
+  updated: '2026-12-08'
+  body: 'Idea: the blood in Bev''s bathroom is painted with invisible red UV paint, so it can''t be seen
+    in normal play. When Clean the Bathroom starts, UV LEDs come on and reveal the blood. Cleaning a splatter
+    turns off the UV light on that spot.
+
+
+    Products (clear or near clear in normal light, glow red under UV):
+
+    - MaxMax UV Invisible Ink, Red: "completely invisible" in normal light, glows bright red (617 nm).
+    Works on plastic, wood and most surfaces. 1/4 oz $18.69, 2 oz $49.52, or marker pens from $11.25.
+    Acetone based, good for clear plastics. https://maxmax.com/phosphorsdyesandinks/uv-inks-dyes-phosphors-and-pigments/invisible-uv-inks/red
+
+    - Techno Glow Invisible Red Glow and UV Paint: acrylic, looks faintly white and is mostly invisible
+    in 1 to 2 thin coats. Firehouse red under UV, and it also glows in the dark. Sizes from 1 fl oz, from
+    $15. https://www.technoglowproducts.com/invisible-red-glow-and-uv-paint
+
+    - Wildfire Invisible-Red (theater grade): clear in normal light. 4 oz $75.22, phone orders only (800-223-1624).
+    Rose Brand says red may not glow under LED blacklight and recommends fluorescent tubes. https://www.rosebrand.com/product2968/Wildfire-Ultraviolet-Sensitive-Paints-Invisible-Clear-Colors.aspx
+
+
+    Key gotchas:
+
+    - Use 365 nm UV LEDs, not the common 395/400 nm ones. Invisible red is much weaker or turns pink or
+    orange at 395 nm. MaxMax and Techno Glow both say 365 nm gives the deepest red.
+
+    - White GI washes out the glow. Dim or kill the apartment''s GI and any white inserts while the UV
+    is on.
+
+    - Try it on a test coupon of the actual playfield or plastic finish first. Invisible inks can leave
+    a slight sheen or white haze on dark art.
+
+
+    Rules and wiring idea:
+
+    - Use 6 small 365 nm UV LEDs, each aimed at one splatter zone. That replaces or doubles up with the
+    current 6 red blood lights.
+
+    - When the mode starts, the UV zones fade in one at a time (the blood appears). Each standup hit cleans
+    a zone by turning its UV LED off. A zone that comes back relights its UV LED. All 6 dark wins.
+
+    - The UV LEDs need their own driver outputs or a small MOSFET board on CobraPin (they aren''t addressable
+    RGB). Check that the forward current fits whatever drives them.'
+- id: n-004
+  title: Losers' Club multiplier
+  table: it-derry
+  tags:
+  - rules
+  - scoring
+  created: '2026-12-10'
+  updated: '2026-12-10'
+  body: 'Mat''s idea (2026-12-10): a scoring multiplier based on how many Losers are in the club.
+
+
+    - 1 recruit = 2x, 2 recruits = 3x, and so on (multiplier = recruits + 1). All 7 recruited = 8x.
+
+    - Draining a ball "kills" a Loser and drops them from the club, so the multiplier goes down by 1.
+
+    - Which Loser dies depends on the mode running when you drain. For example, drain during Clean the
+    Bathroom and you lose Bev.
+
+
+    Open questions to settle:
+
+    - With no mode running, who dies? The most recent recruit, or a random one?
+
+    - Can a lost Loser be won back by replaying their mode, and does it play the same or harder?
+
+    - Does the Ritual of Chud wizard need all 7 alive at once, or all 7 recruited at some point?
+
+    - Do ball save, extra ball and multiball drains (until the last ball) protect the club? Probably yes.
+
+    - Does the multiplier apply to everything, or only to mode and jackpot scoring? Applying it to everything
+    could make late game scores swing hard.
+
+
+    MPF: track recruits as player variables (one flag per Loser) plus a count, and use the score multiplier
+    from the count. A drain handler in a custom mode or a small Python mode picks who dies and clears
+    their flag.'
+- id: n-005
+  title: Captive orbit shot bonus
+  table: it-derry
+  tags:
+  - rules
+  - scoring
+  - shots
+  created: '2026-12-10'
+  updated: '2026-12-10'
+  body: 'Mat''s idea (2026-12-10): a "captive orbit" shot bonus. Hit the captive ball and make the orbit
+    in the same shot, meaning both switches fire within 1.5 to 2 seconds of each other.
+
+
+    Things to settle:
+
+    - Where it goes: Concept 4 doesn''t have a captive ball yet. It needs one placed so a single shot
+    can tap it and carry on into the orbit, or so the captive ball''s kick sends something round the orbit.
+
+    - Order: captive then orbit only, or either order?
+
+    - Award: flat bonus, a light toward a Loser, or worth more while a mode is running?
+
+
+    MPF: a sequence_shots device fits this. Set switch_sequence to the captive ball switch then the orbit
+    switch, with sequence_timeout of 1.5s to 2s, and score it in the base mode. If either order should
+    count, add a second sequence_shots with the switches the other way round. Tune the timeout on the
+    real playfield, since ball speed decides how long the gap really is.'

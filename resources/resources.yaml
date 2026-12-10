@@ -1,0 +1,11 @@
+resources:
+- {title: MPF Cookbook, url: 'https://missionpinball.org/latest/cookbook/', category: Code, tags: [MPF, examples], notes: Recipes for common pinball features in MPF.}
+- {title: MPF documentation, url: 'https://missionpinball.org/latest/', category: Code, tags: [MPF], notes: 'Config reference, mechs, modes, shows.'}
+- {title: MPF users group, url: 'https://groups.google.com/g/mpf-users', category: Community, tags: [MPF, help], notes: Where most CobraPin and OPP questions get answered.}
+- {title: MPF Monitor, url: 'https://pypi.org/project/mpf-monitor', category: Code, tags: [MPF, testing], notes: Playfield image with clickable switches and live device states. Good for wiring and switch tests.}
+- {title: MPF machine tests, url: 'https://mpf-api.readthedocs.io/en/dev/testing/writing_machine_tests.html', category: Code, tags: [MPF, testing], notes: Write Python tests that start modes and hit switches.}
+- {title: MPF keyboard switches, url: 'https://github.com/missionpinball/mpf-docs/blob/main/docs/tutorial/6_keyboard.md', category: Code, tags: [MPF, testing], notes: Map keys to switches to play without hardware.}
+- {title: GMC (Godot media controller), url: 'https://github.com/missionpinball/mpf-gmc', category: Display, tags: [Godot, GMC], notes: The Godot display layer for MPF 0.80.}
+- {title: MPF 0.80 + GMC release thread, url: 'https://groups.google.com/g/mpf-users/c/hqCk8o0LQAw', category: Display, tags: [MPF, GMC], notes: ''}
+- {title: CobraPin overview, url: 'https://www.hackster.io/news/thomas-fulenwider-s-cobrapin-controller-harnesses-two-stm32s-to-drive-your-pinball-machine-3ccbfda78bb6', category: Hardware, tags: [CobraPin, OPP], notes: CobraPin runs OPP firmware; configure it with the MPF opp platform.}
+- {title: Pinball Life, url: 'https://www.pinballlife.com/', category: Hardware, tags: [parts, vendor], notes: Mechs and parts vendor.}

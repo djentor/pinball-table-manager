@@ -1,0 +1,179 @@
+modes:
+- name: SS Georgie
+  id: georgie
+  type: location
+  location: Witcham St drain
+  character: Bill
+  priority: 200
+  light: Clear the Witcham 3-bank
+  start: Red gate
+  goal: Hit the moving paper boat 3 times, then the drain sends the ball to the sewer to finish. Only
+    on game start (first ball)
+  rewards: Recruits Bill
+  notes: ''
+  mpf_mode: georgie
+- name: The Leper
+  id: the_leper
+  type: location
+  location: 29 Neibolt
+  character: Eddie
+  priority: 200
+  light: Drop all 3 Neibolt doors
+  start: Neibolt saucer
+  goal: Hit the doors in the order they light. The well is a cure shot that buys time.
+  rewards: Recruits Eddie
+  notes: ''
+  mpf_mode: the_leper
+- name: Hurry, Henry
+  id: hurry_henry
+  type: location
+  location: Juniper Hill
+  character: Mike
+  priority: 200
+  light: 3 Derry High hits
+  start: Juniper Hill scoop
+  goal: Value counts down from the start. Shoot Juniper Hill again to collect before Henry catches you.
+  rewards: Recruits Mike
+  notes: ''
+  mpf_mode: hurry_henry
+- name: Dam Builder
+  id: dam_builder
+  type: location
+  location: The Barrens
+  character: Ben
+  priority: 200
+  light: Barrens dam standups
+  start: Clubhouse scoop
+  goal: Hit the dam standups to raise the water, then the clubhouse to collect.
+  rewards: Recruits Ben
+  notes: ''
+  mpf_mode: dam_builder
+- name: Clean the Bathroom
+  id: clean_the_bathroom
+  type: location
+  location: Bev's apartment
+  character: Bev
+  priority: 200
+  light: 3 hits on Bev's standup
+  start: Starts on the 3rd standup hit (no hole needed)
+  goal: 6 red lights fade in. Each standup hit cleans one, but a dark light relights every 4 s. Any other
+    Loser's shot recruits a helper that slows the relight (4, 6, 8 s) and cleans an extra light per hit.
+    All 6 dark at once wins. About 60 s.
+  rewards: Recruits Bev
+  notes: 6 LEDs on one CobraPin LED chain, fades done in MPF light shows.
+  mpf_mode: clean_the_bathroom
+- name: Paul Bunyan
+  id: paul_bunyan
+  type: location
+  location: Bassey Park
+  character: Richie
+  priority: 200
+  light: Pop bumper balloons
+  start: Paul Bunyan scoop
+  goal: Hit the Paul Bunyan lane 3 times while Paul is chasing. The axe chops the ball back out each time.
+  rewards: Recruits Richie
+  notes: ''
+  mpf_mode: paul_bunyan
+- name: Quarry Jump
+  id: quarry_jump
+  type: location
+  location: Gravel pit quarry
+  character: Stan
+  priority: 200
+  light: 2 quarry ramps
+  start: Quarry pool sinkhole
+  goal: Ramp combos only. Each ramp is a jump, 4 jumps finishes it.
+  rewards: Recruits Stan
+  notes: ''
+  mpf_mode: quarry_jump
+- name: Paul Bunyan Multiball
+  id: paul_bunyan_multiball
+  type: multiball
+  location: Bassey Park
+  character: ''
+  priority: 300
+  light: Lock 3 balls in the 180 wireform
+  start: Third lock
+  goal: Axe chops each ball back into play. Jackpots on the quarry ramp and Neibolt doors, super jackpot
+    on Paul Bunyan.
+  rewards: Jackpots
+  notes: Can stack with Neibolt multiball for up to 4 balls.
+  mpf_mode: paul_bunyan_multiball
+- name: Neibolt Multiball
+  id: neibolt_multiball
+  type: multiball
+  location: 29 Neibolt
+  character: ''
+  priority: 300
+  light: Neibolt saucer
+  start: Saucer holds one ball and a new ball launches
+  goal: Quick 2-ball add-a-ball. The well is the jackpot shot.
+  rewards: Jackpots
+  notes: ''
+  mpf_mode: neibolt_multiball
+- name: Sewer
+  id: sewer
+  type: feature
+  location: Sewer lower playfield
+  character: ''
+  priority: 250
+  light: Clear the Witcham 3-bank, hit the red gate
+  start: Shoot the drain
+  goal: First visit is the pipe hunt (3 of 3 lights the spider). Spider battle on later visits; beating
+    it lights extra ball on Derry High.
+  rewards: Extra ball
+  notes: Gate stays shut during multiball. Exit VUK returns the ball with a short ball save.
+  mpf_mode: sewer
+- name: Skill Shot
+  id: skill_shot
+  type: feature
+  location: Witcham St
+  character: ''
+  priority: 400
+  light: Every ball start
+  start: Auto launch
+  goal: Knock down the paper boat off the launch. Super skill shot goes to the SKILL rollover, then hit
+    the boat from a flipper within 5 s.
+  rewards: Big award, or a Loser mode start of your choice
+  notes: ''
+  mpf_mode: skill_shot
+- name: Ritual of Chud
+  id: ritual_of_chud
+  type: wizard
+  location: Witcham St drain
+  character: All seven Losers
+  priority: 500
+  light: Recruit all seven Losers
+  start: Witcham St drain
+  goal: Make It small on the main playfield with Paul Bunyan, then finish It against the spider in the
+    sewer.
+  rewards: Wizard
+  notes: If the sewer ball drains first, the Losers stay recruited and the wizard relights after one more
+    location shot.
+  mpf_mode: ritual_of_chud
+- name: Losers' Club Multiplier
+  id: losers_club_multiplier
+  type: feature
+  location: All modes
+  character: All seven Losers
+  priority: 100
+  light: Always on once the first Loser is recruited
+  start: First recruit
+  goal: Score multiplier is recruits + 1 (1 recruit = 2x, up to 8x with all 7). Draining kills a Loser
+    tied to the running mode, removing them from the club and lowering the multiplier by 1.
+  rewards: Score multiplier
+  notes: Idea from Mat, 2026-12-10. Open questions are in the Losers' Club multiplier note.
+  mpf_mode: losers_club
+- name: Captive Orbit
+  id: captive_orbit
+  type: feature
+  location: Captive ball + orbit
+  character: ''
+  priority: 150
+  light: Always on
+  start: Captive ball switch then orbit switch within 1.5 to 2 s
+  goal: Hit the captive ball and make the orbit in the same shot for a shot bonus.
+  rewards: Shot bonus (amount to be decided)
+  notes: Idea from Mat, 2026-12-10. Captive ball not on the C4 layout yet. MPF sequence_shots with a sequence_timeout
+    of about 1.5 to 2 s.
+  mpf_mode: base

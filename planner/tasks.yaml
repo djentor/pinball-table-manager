@@ -1,0 +1,84 @@
+tasks:
+- id: t-001
+  text: Verify WPC flipper mechs clear each other on the 7.14 in pivots (right mech rotated 60 deg)
+  table: core
+  done: false
+  priority: high
+  source: claude
+  source_link: ''
+  note_ids: []
+  created: '2026-12-02'
+- id: t-002
+  text: Confirm launch guide target locations at the top of the shooter lane
+  table: core
+  done: false
+  priority: normal
+  source: claude
+  source_link: ''
+  note_ids: []
+  created: '2026-12-02'
+- id: t-003
+  text: Replace trough and launcher placeholder blocks with real geometry
+  table: core
+  done: false
+  priority: normal
+  source: claude
+  source_link: ''
+  note_ids: []
+  created: '2026-12-02'
+- id: t-004
+  text: Shot angle pass on every shot marked "check" in the shot map
+  table: it-derry
+  done: false
+  priority: high
+  source: claude
+  source_link: https://claude.ai/artifact/1dDXsiiaZwo24tshN2LGaR
+  note_ids: []
+  created: '2026-12-02'
+- id: t-005
+  text: Decide if the Bowers gang lower third is just art plus the rock fight meter, or a real feature
+  table: it-derry
+  done: false
+  priority: normal
+  source: claude
+  source_link: https://claude.ai/artifact/1dDXsiiaZwo24tshN2LGaR
+  note_ids:
+  - n-002
+  created: '2026-12-02'
+- id: t-006
+  text: Print and test the Witcham St drain
+  table: it-derry
+  done: false
+  priority: normal
+  source: manual
+  source_link: ''
+  note_ids: []
+  created: '2026-12-07'
+- id: t-007
+  text: Prototype Paul Bunyan axe blade shape and coil strength
+  table: it-derry
+  done: false
+  priority: normal
+  source: claude
+  source_link: ''
+  note_ids: []
+  created: '2026-12-02'
+- id: t-008
+  text: Copy the MPF + CobraPin machine config from the media computer into this app
+  table: ''
+  done: false
+  priority: normal
+  source: claude
+  source_link: ''
+  note_ids: []
+  created: '2026-12-07'
+- id: t-009
+  text: Test invisible red UV paint samples under 365 nm LEDs on a playfield finish coupon
+  table: it-derry
+  done: false
+  priority: normal
+  source: claude
+  source_link: ''
+  note_ids:
+  - n-003
+  created: '2026-12-08'

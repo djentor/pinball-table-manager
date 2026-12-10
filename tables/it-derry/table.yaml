@@ -1,0 +1,46 @@
+name: IT
+tagline: Gather the seven Losers across Derry and finish It in the sewers
+description: 'Stephen King''s IT, movie based (1990 miniseries and the 2017/2019 films). Concept 4 "Map
+  of Derry" is the lead layout: seven Derry locations each run one mode, finishing a mode recruits that
+  location''s Loser, and recruiting all seven lights the Ritual of Chud wizard at the Witcham St drain.
+  Big toys: Paul Bunyan with a chopping axe lock, the sewer lower playfield with a spider battle, and
+  the Neibolt house. Pennywise is suggested with balloons and the red gate, never shown directly.'
+tags:
+- IT
+- horror
+- Stephen King
+- movie
+- lower playfield
+- toys
+version: 0.1.0
+status: Design
+resources_folder: IT
+extra_folders: []
+mockup: tables/it-derry/media/c4-sketch.png
+links:
+- label: Game code (pin-base)
+  url: https://github.com/djentor/pin-base
+- label: Concept 4 ruleset (doc)
+  url: https://claude.ai/artifact/1dDXsiiaZwo24tshN2LGaR
+- label: Design canvas
+  url: https://claude.ai/artifact/L78tm3vLJHP5hQhB43qJPM
+- label: Project history
+  path: IT/IT-Derry-Playfield/PROJECT_HISTORY.md
+- label: Mechs notes
+  path: IT/IT-Derry-Playfield/MECHS.md
+decisions:
+- date: '2026-12-02'
+  text: Concept 4 Map of Derry is the lead layout.
+- date: '2026-12-02'
+  text: Paul Bunyan 3-ball lock is the only physical lock, on top of the playfield. Axe chops balls back
+    into play.
+- date: '2026-12-02'
+  text: Neibolt saucer is a quick add-a-ball, not a long-term lock.
+- date: '2026-12-02'
+  text: Cistern lift and floating souls are saved for another table.
+- date: '2026-12-02'
+  text: Bev's apartment replaces Bill's garage. Derry High stays above the launch as the mystery award
+    standup.
+- date: '2026-12-02'
+  text: Trough holds 8 balls.
+code_repo: djentor/pin-base

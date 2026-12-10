@@ -1,0 +1,37 @@
+name: Core System
+tagline: The cabinet, fixed lower third and electronics every table plugs into
+description: 'Shared hardware that stays in the cabinet when tables are swapped. Fixed mechs hang under
+  a 1/8 in metal mech plate directly below the 1/2 in swappable playfield: slings, WPC flippers, 8-ball
+  trough with VUK, and a Williams auto launcher on the right. CobraPin (OPP firmware) drives everything
+  through MPF, with Godot (GMC) on the display.'
+tags:
+- cabinet
+- lower third
+- CobraPin
+- MPF
+version: 0.1.0
+status: Design
+kind: core
+resources_folder: modular-lower-third
+extra_folders: []
+mockup: ''
+playfield_size_in:
+- 20.25
+- 44
+links:
+- label: Lower third 3D viewer
+  url: https://claude.ai/artifact/HrJamRPNyNstr41fWTuxMC
+- label: Mech plate DXF
+  path: modular-lower-third/dxf/mech_plate.dxf
+- label: Playfield cutouts DXF
+  path: modular-lower-third/dxf/playfield_cutouts.dxf
+- label: HANDOFF notes
+  path: modular-lower-third/HANDOFF.md
+decisions:
+- date: '2026-12-02'
+  text: Lower third based on stern_playfield.stl (20.25 x 44 in), full board bottom edge, no apron notches.
+- date: '2026-12-02'
+  text: Trough is one long cutout from the drain to a VUK, with a top cover turning the ball into the
+    shooter lane.
+- date: '2026-12-02'
+  text: Shooter is a Williams A-14525 auto launch on the right.
