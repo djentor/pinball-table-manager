@@ -1,0 +1,378 @@
+settings:
+  balls: 3
+  multiplier_var: losers
+  vars:
+    losers: 0
+  var_max:
+    losers: 7
+  stack_locations: false
+  crop:
+  - 0.041
+  - 0.098
+  - 0.504
+  - 0.958
+components:
+- id: witcham_bank
+  name: Witcham 3-bank
+  kind: drop
+  score: 500
+  x: 0.109
+  y: 0.609
+- id: red_gate
+  name: Red gate
+  kind: gate
+  score: 1000
+  x: 0.098
+  y: 0.561
+- id: witcham_drain
+  name: Witcham St drain
+  kind: sinkhole
+  score: 2500
+  x: 0.087
+  y: 0.591
+- id: paper_boat
+  name: Paper boat
+  kind: toy
+  score: 2000
+  x: 0.119
+  y: 0.489
+- id: door_l
+  name: Neibolt door left
+  kind: drop
+  score: 500
+  x: 0.279
+  y: 0.233
+- id: door_c
+  name: Neibolt door center
+  kind: drop
+  score: 500
+  x: 0.304
+  y: 0.233
+- id: door_r
+  name: Neibolt door right
+  kind: drop
+  score: 500
+  x: 0.328
+  y: 0.233
+- id: neibolt_saucer
+  name: Neibolt saucer
+  kind: saucer
+  score: 2500
+  x: 0.349
+  y: 0.169
+- id: neibolt_well
+  name: The well
+  kind: sinkhole
+  score: 2000
+  x: 0.188
+  y: 0.25
+- id: juniper_scoop
+  name: Juniper Hill scoop
+  kind: scoop
+  score: 2500
+  x: 0.136
+  y: 0.228
+- id: quarry_ramp
+  name: Quarry ramp
+  kind: ramp
+  score: 5000
+  x: 0.382
+  y: 0.267
+- id: quarry_sinkhole
+  name: Quarry pool sinkhole
+  kind: sinkhole
+  score: 2500
+  x: 0.462
+  y: 0.172
+- id: pops
+  name: Balloon pops
+  kind: pop
+  score: 250
+  x: 0.44
+  y: 0.339
+- id: paul_bunyan
+  name: Paul Bunyan lane
+  kind: lane
+  score: 5000
+  x: 0.475
+  y: 0.409
+- id: dam_standups
+  name: Barrens dam standups
+  kind: standup
+  score: 1000
+  x: 0.372
+  y: 0.45
+- id: clubhouse_scoop
+  name: Clubhouse scoop
+  kind: scoop
+  score: 2500
+  x: 0.387
+  y: 0.533
+- id: derry_high
+  name: Derry High standup
+  kind: standup
+  score: 1000
+  x: 0.434
+  y: 0.613
+- id: bev_standup
+  name: Bev's standup
+  kind: standup
+  score: 1000
+  x: 0.114
+  y: 0.353
+- id: skill_rollover
+  name: SKILL rollover
+  kind: rollover
+  score: 1000
+  x: 0.143
+  y: 0.411
+- id: orbit
+  name: Left orbit
+  kind: orbit
+  score: 3000
+  x: 0.068
+  y: 0.267
+- id: sewer_pipes
+  name: Sewer pipes
+  kind: target
+  score: 1000
+  x: 0.223
+  y: 0.639
+- id: sewer_spider
+  name: Spider
+  kind: toy
+  score: 5000
+  x: 0.27
+  y: 0.583
+- id: slings
+  name: Slings
+  kind: sling
+  score: 10
+  x: 0.124
+  y: 0.778
+- id: captive_ball
+  name: Captive ball
+  kind: captive
+  score: 2000
+logic:
+  georgie:
+    light_when:
+      hits: witcham_bank
+      count: 3
+    start: red_gate
+    steps:
+    - text: Hit the moving paper boat
+      hits: paper_boat
+      count: 3
+      score: 100000
+    - text: Shoot the drain to the sewer
+      hits: witcham_drain
+      score: 250000
+    complete:
+      score: 500000
+      add:
+        losers: 1
+      say: Bill joins the Losers' Club
+  the_leper:
+    light_when:
+      hits:
+      - door_l
+      - door_c
+      - door_r
+      count: 3
+    start: neibolt_saucer
+    timer: 45
+    extra_time:
+      neibolt_well: 10
+    steps:
+    - text: Hit the lit door (center)
+      hits: door_c
+      score: 75000
+    - text: Hit the lit door (left)
+      hits: door_l
+      score: 100000
+    - text: Hit the lit door (right)
+      hits: door_r
+      score: 150000
+    complete:
+      score: 500000
+      add:
+        losers: 1
+      say: Eddie joins the Losers' Club
+  hurry_henry:
+    light_when:
+      hits: derry_high
+      count: 3
+    start: juniper_scoop
+    timer: 30
+    hurry:
+      from: 2000000
+      to: 250000
+    steps:
+    - text: Shoot Juniper Hill before Henry catches you
+      hits: juniper_scoop
+      score: hurry
+    complete:
+      score: 500000
+      add:
+        losers: 1
+      say: Mike joins the Losers' Club
+  dam_builder:
+    light_when:
+      hits: dam_standups
+      count: 3
+    start: clubhouse_scoop
+    steps:
+    - text: Raise the water on the dam
+      hits: dam_standups
+      count: 4
+      score: 100000
+    - text: Collect at the clubhouse
+      hits: clubhouse_scoop
+      score: 300000
+    complete:
+      score: 500000
+      add:
+        losers: 1
+      say: Ben joins the Losers' Club
+  clean_the_bathroom:
+    light_when:
+      hits: bev_standup
+      count: 2
+    start: bev_standup
+    timer: 60
+    steps:
+    - text: Clean the 6 red lights on Bev's standup
+      hits: bev_standup
+      count: 6
+      score: 150000
+    complete:
+      score: 500000
+      add:
+        losers: 1
+      say: Bev joins the Losers' Club
+  paul_bunyan:
+    light_when:
+      hits: pops
+      count: 10
+    start: paul_bunyan
+    steps:
+    - text: Hit the Paul Bunyan lane while he chases
+      hits: paul_bunyan
+      count: 3
+      score: 150000
+    complete:
+      score: 500000
+      add:
+        losers: 1
+      say: Richie joins the Losers' Club
+  quarry_jump:
+    light_when:
+      hits: quarry_ramp
+      count: 2
+    start: quarry_sinkhole
+    steps:
+    - text: Jump the quarry ramp
+      hits: quarry_ramp
+      count: 4
+      score: 125000
+    complete:
+      score: 500000
+      add:
+        losers: 1
+      say: Stan joins the Losers' Club
+  paul_bunyan_multiball:
+    light_when:
+      hits: paul_bunyan
+      count: 2
+    start: paul_bunyan
+    balls: 3
+    repeat: true
+    steps:
+    - text: 'Jackpots: quarry ramp or Neibolt doors'
+      hits:
+      - quarry_ramp
+      - door_l
+      - door_c
+      - door_r
+      count: 3
+      score: 250000
+    - text: 'Super jackpot: Paul Bunyan'
+      hits: paul_bunyan
+      score: 1000000
+    complete:
+      say: Jackpots relit
+  neibolt_multiball:
+    light_when:
+      hits: neibolt_well
+      count: 2
+    start: neibolt_saucer
+    balls: 2
+    repeat: true
+    steps:
+    - text: Jackpot at the well
+      hits: neibolt_well
+      count: 2
+      score: 300000
+  sewer:
+    light_when:
+      hits: red_gate
+      count: 1
+    start: witcham_drain
+    repeat: true
+    steps:
+    - text: Pipe hunt
+      hits: sewer_pipes
+      count: 3
+      score: 75000
+    - text: Beat the spider
+      hits: sewer_spider
+      count: 3
+      score: 300000
+    complete:
+      say: Extra ball lit at Derry High
+  skill_shot:
+    start: ball_start
+    timer: 5
+    fail: 'off'
+    steps:
+    - text: Knock down the paper boat off the launch
+      hits: paper_boat
+      score: 250000
+    complete:
+      say: Skill shot!
+  ritual_of_chud:
+    light_when:
+      var: losers
+      gte: 7
+    start: witcham_drain
+    balls: 2
+    steps:
+    - text: Make It small with Paul Bunyan
+      hits: paul_bunyan
+      count: 3
+      score: 1000000
+    - text: Finish It against the spider
+      hits: sewer_spider
+      count: 3
+      score: 5000000
+    complete:
+      score: 10000000
+      say: It is dead. For now.
+  losers_club_multiplier:
+    start: game_start
+    persist: true
+    on_drain:
+      add:
+        losers: -1
+      say: A Loser falls. The multiplier drops by 1
+  captive_orbit:
+    start: game_start
+    persist: true
+    combos:
+    - name: Captive orbit bonus
+      hits:
+      - captive_ball
+      - orbit
+      within: 2
+      score: 150000

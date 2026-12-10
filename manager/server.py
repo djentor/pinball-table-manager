@@ -44,8 +44,8 @@ HERE = Path(__file__).resolve().parent
 STATIC = HERE / "static"
 LOCAL_ROOT = HERE.parent  # the PINBALL folder when run from the Mac
 
-SECTIONS = {"table", "hardware", "rules", "visuals"}
-DEFAULTS = {"table": {}, "hardware": {"items": []}, "rules": {"modes": []}, "visuals": {"links": []}}
+SECTIONS = {"table", "hardware", "rules", "visuals", "sim"}
+DEFAULTS = {"table": {}, "hardware": {"items": []}, "rules": {"modes": []}, "visuals": {"links": []}, "sim": {"settings": {}, "components": [], "logic": {}}}
 STORES = {"notes": "planner/notes.yaml", "tasks": "planner/tasks.yaml"}
 RESOURCES = "resources/resources.yaml"
 
@@ -322,6 +322,7 @@ def load_table(table_id: str, full=False, tasks=None):
         "hardware": hw,
         "rules": rules,
         "visuals": read_yaml(f"{d}/visuals.yaml", DEFAULTS["visuals"]),
+        "sim": read_yaml(f"{d}/sim.yaml", DEFAULTS["sim"]),
         "folder": d,
     }
 
