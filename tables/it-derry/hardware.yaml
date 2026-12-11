@@ -1,17 +1,25 @@
 items:
-- {name: Paul Bunyan statue toy (v2), category: Toys, vendor: 3D print, url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: 'Coil-driven axe, files in paul-bunyan/.'}
-- {name: Paul Bunyan axe coil, category: Coils, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: '', notes: Pull solenoid inside the statue.}
-- {name: Lock hold magnet, category: Coils, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: '', notes: Under the playfield at Paul's boots.}
-- {name: 180 degree lock wireform, category: Ramps and wireforms, vendor: '', url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: About 3.5 in of wire before the bend for 3 balls.}
-- {name: Neibolt house, category: Toys, vendor: 3D print, url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: '108 mm tall x 152 wide print.'}
-- {name: Pennywise head ball toy, category: Toys, vendor: 3D print, url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: Ball in the mouth and out the back.}
+- {name: Paul Bunyan statue toy (v2), category: Toys, vendor: 3D print, url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: 'Coil-driven axe, files in paul-bunyan/. Not on whitewood v1; could move to the right ramp top as a toy.'}
+- {name: Paul Bunyan axe coil, category: Coils, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: '', notes: Pull solenoid inside the statue. On hold, not on whitewood v1.}
+- {name: Lock hold magnet, category: Coils, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: '', notes: Under the playfield at Paul's boots. On hold, not on whitewood v1.}
+- {name: 180 degree lock wireform, category: Ramps and wireforms, vendor: '', url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: About 3.5 in of wire before the bend for 3 balls. On hold, not on whitewood v1.}
+- {name: Neibolt house, category: Toys, vendor: 3D print, url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: '108 mm tall x 152 wide print. Whitewood v1: splits in the middle and swings open on side hinges for the Pennywise battle; front door open.'}
+- {name: Pennywise head ball toy, category: Toys, vendor: 3D print, url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: 'Back-wall VUK version: slides out from the back wall during the Pennywise battle, 3-ball lock in the throat tube.'}
 - {name: Witcham St sidewalk and storm drain, category: Toys, vendor: 3D print, url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: ''}
 - {name: Sewer lower playfield (10 x 10 in), category: Playfield, vendor: '', url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: Pipe hunt plus spider battle.}
 - {name: Giant spider target, category: Toys, vendor: 3D print, url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: ''}
-- {name: 3-bank drop target, category: Targets, vendor: Pinball Life, url: '', unit_cost: null, qty: 2, status: owned, part_no: PBL-100-0078-00, notes: Witcham curb bank and Neibolt doors.}
+- {name: 3-bank drop target, category: Targets, vendor: Pinball Life, url: '', unit_cost: null, qty: 2, status: owned, part_no: PBL-100-0078-00, notes: Witcham curb bank. Neibolt door bank is not on whitewood v1, so one is spare.}
 - {name: Paper boat stepper sled, category: Mechs, vendor: '', url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: Moving drop target for the skill shot.}
-- {name: Pop bumpers, category: Mechs, vendor: '', url: '', unit_cost: null, qty: 3, status: to buy, part_no: '', notes: Bassey Park balloons.}
-- {name: Scoops, category: Mechs, vendor: '', url: '', unit_cost: null, qty: 3, status: to buy, part_no: '', notes: 'Juniper Hill, Clubhouse, Paul Bunyan.'}
+- {name: Pop bumpers, category: Mechs, vendor: '', url: '', unit_cost: null, qty: 3, status: to buy, part_no: '', notes: Bassey Park balloons. Not on whitewood v1.}
+- {name: Scoops, category: Mechs, vendor: '', url: '', unit_cost: null, qty: 0, status: to buy, part_no: '', notes: 'Juniper Hill, Clubhouse, Paul Bunyan scoops are not on whitewood v1.'}
 - {name: Sewer exit VUK, category: Mechs, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: '', notes: ''}
-- {name: Standup targets, category: Targets, vendor: '', url: '', unit_cost: null, qty: 4, status: to buy, part_no: '', notes: "Bev's apartment, Derry High, Barrens dam."}
+- {name: Standup targets, category: Targets, vendor: '', url: '', unit_cost: null, qty: 4, status: to buy, part_no: '', notes: "Whitewood v1: Bev's ramp entrance pair, Bev's ramp side standup, captive ball back standup."}
 - {name: Playfield blank, category: Playfield, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: '', notes: '1/2 in, cut with the lower third router jigs.'}
+- {name: Bev's ramp, category: Ramps and wireforms, vendor: '', url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: 'Whitewood v1: climbs left of center, 180 turn into the back wall of the elevated Bev apartment (v6 print).'}
+- {name: Center ramp, category: Ramps and wireforms, vendor: '', url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: Ends at the Neibolt front door / Pennywise throat lock.}
+- {name: Right ramp + right side wireform, category: Ramps and wireforms, vendor: '', url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: Back right corner, wireform down the right side to the right inlane.}
+- {name: Captive ball assembly, category: Mechs, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: '', notes: Captive ball lane with a standup at the back.}
+- {name: Spinner, category: Targets, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: '', notes: Right inner orbit lane.}
+- {name: Clubhouse mini flipper, category: Mechs, vendor: '', url: '', unit_cost: null, qty: 1, status: owned, part_no: '', notes: Upper third flipper on the right wall. Held up it opens the secret path behind it.}
+- {name: Clubhouse path lock, category: Mechs, vendor: '', url: '', unit_cost: null, qty: 1, status: to buy, part_no: '', notes: 'Ball lock at the secret path exit, active in some modes (post or gate, TBD).'}
+- {name: Neibolt house opening mech, category: Mechs, vendor: '', url: '', unit_cost: null, qty: 1, status: to make, part_no: '', notes: Splits the house down the middle on side hinges and moves the Pennywise head out from the back wall.}

@@ -82,3 +82,42 @@ tasks:
   note_ids:
   - n-003
   created: '2026-12-08'
+- id: t-20261211a
+  text: Pick a Derry location for the right ramp
+  details: 'Options on the canvas shots board: quarry jump (Stan, proposed), Bassey Park with Paul Bunyan
+    (Richie), the Standpipe, Kansas St hill.'
+  table: it-derry
+  done: false
+  priority: normal
+  source: claude
+  source_link: https://claude.ai/code/project/chan_012Y3dqqvH1ZSCePQUJgw96p?thread=cmsg_012Y3dqqvH1ZSCePQUJgw96pUXjDtQ9BYgu9CxGyi7i7Ms
+  note_ids:
+  - n-006
+  - n-007
+  created: '2026-12-11'
+- id: t-20261211b
+  text: Decide what happens to the parts not on the whitewood
+  details: Paul Bunyan lock, Bassey Park pops, Juniper Hill, gravel pit, Derry High, Neibolt drops and
+    well, Barrens dam.
+  table: it-derry
+  done: false
+  priority: normal
+  source: claude
+  source_link: https://claude.ai/code/project/chan_012Y3dqqvH1ZSCePQUJgw96p?thread=cmsg_012Y3dqqvH1ZSCePQUJgw96pUXjDtQ9BYgu9CxGyi7i7Ms
+  note_ids:
+  - n-006
+  - n-007
+  created: '2026-12-11'
+- id: t-20261211c
+  text: Review the whitewood mode mapping in Rules
+  details: 'New shots got proposed Losers: Ben library, Mike captive bolt, Richie hammock, Stan quarry.
+    Pennywise Battle and Hideout Multiball replace the old multiballs.'
+  table: it-derry
+  done: false
+  priority: normal
+  source: claude
+  source_link: https://claude.ai/code/project/chan_012Y3dqqvH1ZSCePQUJgw96p?thread=cmsg_012Y3dqqvH1ZSCePQUJgw96pUXjDtQ9BYgu9CxGyi7i7Ms
+  note_ids:
+  - n-006
+  - n-007
+  created: '2026-12-11'

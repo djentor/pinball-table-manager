@@ -125,15 +125,15 @@ notes:
   - scoring
   - shots
   created: '2026-12-10'
-  updated: '2026-12-10'
+  updated: '2026-12-11'
   body: 'Mat''s idea (2026-12-10): a "captive orbit" shot bonus. Hit the captive ball and make the orbit
     in the same shot, meaning both switches fire within 1.5 to 2 seconds of each other.
 
 
     Things to settle:
 
-    - Where it goes: Concept 4 doesn''t have a captive ball yet. It needs one placed so a single shot
-    can tap it and carry on into the orbit, or so the captive ball''s kick sends something round the orbit.
+    - Where it goes: whitewood v1 (2026-12-11) has the captive ball right beside the inner orbit entrance,
+    so the combo is captive ball then inner orbit.
 
     - Order: captive then orbit only, or either order?
 
@@ -144,3 +144,81 @@ notes:
     switch, with sequence_timeout of 1.5s to 2s, and score it in the base mode. If either order should
     count, add a second sequence_shots with the switches the other way round. Tune the timeout on the
     real playfield, since ball speed decides how long the gap really is.'
+- id: n-006
+  title: Whitewood v1 layout
+  table: it-derry
+  tags:
+  - layout
+  - whitewood
+  body: 'Mat''s whitewood v1 mockup, from his annotated photo (2026-12-11). Sketch: IT/IT-Derry-Playfield/C4Sketch-whitewood-v1.png
+    and the design canvas (Concept 4 page).
+
+
+    Shots, left to right:
+
+    - **Witcham St drain** on the left wall (stays as designed).
+
+    - **Outer orbit** enters under Bev''s apartment, runs around the top and exits at the clubhouse flipper.
+
+    - **Bev''s ramp** climbs to the elevated, angled apartment and enters it from the back. Two standups
+    at the entrance, one each side, plus a right-facing standup on the ramp''s right side, mainly hit
+    from the clubhouse flipper.
+
+    - **Outer orbit inner entrance**, right of Bev''s ramp, hit from the clubhouse flipper, feeds the
+    outer orbit.
+
+    - **Inner orbit** loops around the captive ball and center ramp and exits through the spinner.
+
+    - **Captive ball** with a standup at the back of its lane.
+
+    - **Center ramp** hits the Neibolt house in normal play. Pennywise battle: the house splits open on
+    side hinges, the Pennywise head comes out from the back wall, door shots go back into the lock tube
+    in his throat, the last lock opens the house and he spits the balls out for multiball.
+
+    - **Spinner** in the right inner orbit lane.
+
+    - **Right ramp** to the back right corner, wireform down the right side. No Derry location yet.
+
+    - **Clubhouse flipper** (upper third, right wall). Held up, a main flipper shot goes behind it into
+    a small curved path with a ball lock at the exit in some modes.
+
+
+    Not on the whitewood (need a call from Mat): Paul Bunyan lock and statue, Bassey Park pops, Juniper
+    Hill scoop, gravel pit ramp, Derry High standup, Neibolt drop targets and the well, Barrens dam standups.
+    The sewer grate window isn''t visible on the whitewood either; it''s still drawn in the center.'
+  created: '2026-12-11'
+  updated: '2026-12-11'
+- id: n-007
+  title: Whitewood theme ideas per shot
+  table: it-derry
+  tags:
+  - ideas
+  - theme
+  - whitewood
+  body: 'Proposed Derry location and Loser for each whitewood shot (also on the canvas board "Concept
+    4 shots + themes"). Rules and Sim are updated to match, as a proposal.
+
+
+    - Witcham St drain: Bill, SS Georgie (no change).
+
+    - Bev''s ramp: Bev, Clean the Bathroom. Entrance standups are the sink; the side standup is Ben''s
+    postcard ("your hair is winter fire").
+
+    - Outer orbit: Henry Bowers chase hurry-up, ending safe at the clubhouse.
+
+    - Outer orbit inner entrance: the Kissing Bridge, small bridge prop with carved initials.
+
+    - Inner orbit + spinner: Ben, the Derry Public Library. Spins are pages; alt is Bill''s garage slideshow.
+
+    - Captive ball: Mike, the captive bolt at the Hanlon farm. Back standup is the sheep pen gate.
+
+    - Center ramp: Eddie, The Leper at Neibolt; Pennywise battle multiball.
+
+    - Right ramp: Stan, the quarry jump (recommended). Ramp is the cliff, wireform is the drop into the
+    water. Alternatives: Bassey Park with Paul Bunyan swinging over the ramp exit (Richie), the Standpipe,
+    Kansas St hill.
+
+    - Clubhouse flipper + secret path: Richie, the hammock. The secret path is the hidden trapdoor; the
+    lock is the hideout (Hideout Multiball).'
+  created: '2026-12-11'
+  updated: '2026-12-11'
