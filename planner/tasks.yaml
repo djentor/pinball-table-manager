@@ -96,9 +96,10 @@ tasks:
   - n-007
   created: '2026-12-11'
 - id: t-20261211b
-  text: Decide what happens to the parts not on the whitewood
-  details: Paul Bunyan lock, Bassey Park pops, Juniper Hill, gravel pit, Derry High, Neibolt drops and
-    well, Barrens dam.
+  text: Place the scenery pieces on the playfield
+  details: 'Mat decided (2026-12-11): Juniper Hill top left (indirect, outer orbit left rollover), gravel
+    pit and Derry High as art or static (Derry High maybe at the shooter lane exit), dam as art maybe
+    with a fixed standup. Paul Bunyan and pops still unplaced.'
   table: it-derry
   done: false
   priority: normal

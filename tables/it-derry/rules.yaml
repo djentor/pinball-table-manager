@@ -23,7 +23,8 @@ modes:
   goal: Ramp shots knock on the Neibolt door while the Leper comes for Eddie. 3 ramps in 45 s; the inner
     orbit buys time (run for the inhaler).
   rewards: Recruits Eddie
-  notes: Whitewood v1 proposal (2026-12-11), not final.
+  notes: The old door drop targets are now a single hole target in the Neibolt front door, with lights
+    and light shows per mode (Mat, 2026-12-11). Whitewood v1 proposal, not final.
   mpf_mode: the_leper
 - name: Hurry, Henry
   id: hurry_henry
@@ -31,13 +32,13 @@ modes:
   location: Outer orbit
   character: Henry Bowers
   priority: 200
-  light: 3 outer orbits
+  light: 3 Juniper Hill rollovers (outer orbit left rollover)
   start: Outer orbit
-  goal: Henry chases the Losers around the edge of town. Value counts down; make the orbit again (or the
-    Kissing Bridge entrance) to reach the clubhouse, where he can't follow.
+  goal: Henry breaks out of Juniper Hill and chases the Losers around the edge of town. Value counts down;
+    make the orbit again (or the Kissing Bridge entrance) to reach the clubhouse, where he can't follow.
   rewards: Hurry-up value
-  notes: No longer a Loser mode now that Juniper Hill is off the whitewood. Whitewood v1 proposal (2026-12-11),
-    not final.
+  notes: Juniper Hill stays in the top left corner as art or static scenery, triggered indirectly by the
+    outer orbit left rollover (Mat, 2026-12-11). No longer a Loser mode.
   mpf_mode: hurry_henry
 - name: The Library
   id: library_stacks

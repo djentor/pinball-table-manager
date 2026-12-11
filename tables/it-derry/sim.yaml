@@ -72,6 +72,12 @@ components:
   score: 3000
   x: 0.132
   y: 0.409
+- id: juniper_rollover
+  name: Outer orbit left rollover (Juniper Hill)
+  kind: rollover
+  score: 1000
+  x: 0.068
+  y: 0.232
 - id: kissing_bridge
   name: Outer orbit inner entrance (Kissing Bridge)
   kind: lane
@@ -103,7 +109,7 @@ components:
   x: 0.29
   y: 0.322
 - id: pennywise_lock
-  name: Neibolt door / Pennywise throat lock
+  name: Neibolt front door hole (Pennywise lock)
   kind: sinkhole
   score: 5000
   x: 0.29
@@ -189,7 +195,7 @@ logic:
       say: Eddie joins the Losers' Club
   hurry_henry:
     light_when:
-      hits: outer_orbit
+      hits: juniper_rollover
       count: 3
     start: outer_orbit
     timer: 30
