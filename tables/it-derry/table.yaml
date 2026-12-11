@@ -1,10 +1,12 @@
 name: IT
 tagline: Gather the seven Losers across Derry and finish It in the sewers
-description: 'Stephen King''s IT, movie based (1990 miniseries and the 2017/2019 films). Concept 4 "Map
-  of Derry" is the lead layout: seven Derry locations each run one mode, finishing a mode recruits that
-  location''s Loser, and recruiting all seven lights the Ritual of Chud wizard at the Witcham St drain.
-  Big toys: Paul Bunyan with a chopping axe lock, the sewer lower playfield with a spider battle, and
-  the Neibolt house. Pennywise is suggested with balloons and the red gate, never shown directly.'
+description: 'Stephen King''s IT, movie based (1990 miniseries and the 2017/2019 films). Layout follows
+  Mat''s whitewood v1 (2026-12-11): Witcham St drain, Bev''s ramp into the elevated apartment, outer and
+  inner orbits, captive ball, center ramp into the Neibolt house, spinner, right ramp, and a clubhouse
+  upper flipper with a secret path. Seven Derry locations each run one mode, finishing a mode recruits
+  that location''s Loser, and recruiting all seven lights the Ritual of Chud wizard at the Witcham St
+  drain. Big toys: the Neibolt house that opens for the Pennywise head lock and multiball, and the
+  sewer lower playfield with a spider battle.'
 tags:
 - IT
 - horror
@@ -22,6 +24,8 @@ links:
   url: https://github.com/djentor/pin-base
 - label: Concept 4 ruleset (doc)
   url: https://claude.ai/artifact/1dDXsiiaZwo24tshN2LGaR
+- label: Whitewood v1 sketch (PNG)
+  path: IT/IT-Derry-Playfield/C4Sketch-whitewood-v1.png
 - label: Design canvas
   url: https://claude.ai/artifact/L78tm3vLJHP5hQhB43qJPM
 - label: Project history
@@ -43,4 +47,8 @@ decisions:
     standup.
 - date: '2026-12-02'
   text: Trough holds 8 balls.
+- date: '2026-12-11'
+  text: Whitewood v1 is the layout. Pennywise throat lock (center ramp, Neibolt opens) is the main 3-ball lock, replacing the Paul Bunyan lock. Clubhouse secret path has its own lock in some modes.
+- date: '2026-12-11'
+  text: Right ramp has no Derry location yet. Proposed Stan's quarry jump; mode mapping for the new shots is a proposal awaiting Mat's OK.
 code_repo: djentor/pin-base

@@ -10,128 +10,134 @@ settings:
   - 0.041
   - 0.098
   - 0.504
-  - 0.958
+  - 0.963
 components:
 - id: witcham_bank
   name: Witcham 3-bank
   kind: drop
   score: 500
-  x: 0.109
-  y: 0.609
+  x: 0.107
+  y: 0.594
 - id: red_gate
   name: Red gate
   kind: gate
   score: 1000
-  x: 0.098
-  y: 0.561
+  x: 0.099
+  y: 0.582
 - id: witcham_drain
   name: Witcham St drain
   kind: sinkhole
   score: 2500
-  x: 0.087
-  y: 0.591
+  x: 0.088
+  y: 0.594
 - id: paper_boat
   name: Paper boat
   kind: toy
   score: 2000
   x: 0.119
-  y: 0.489
-- id: door_l
-  name: Neibolt door left
-  kind: drop
-  score: 500
-  x: 0.279
-  y: 0.233
-- id: door_c
-  name: Neibolt door center
-  kind: drop
-  score: 500
-  x: 0.304
-  y: 0.233
-- id: door_r
-  name: Neibolt door right
-  kind: drop
-  score: 500
-  x: 0.328
-  y: 0.233
-- id: neibolt_saucer
-  name: Neibolt saucer
-  kind: saucer
-  score: 2500
-  x: 0.349
-  y: 0.169
-- id: neibolt_well
-  name: The well
-  kind: sinkhole
-  score: 2000
-  x: 0.188
-  y: 0.25
-- id: juniper_scoop
-  name: Juniper Hill scoop
-  kind: scoop
-  score: 2500
-  x: 0.136
-  y: 0.228
-- id: quarry_ramp
-  name: Quarry ramp
-  kind: ramp
-  score: 5000
-  x: 0.382
-  y: 0.267
-- id: quarry_sinkhole
-  name: Quarry pool sinkhole
-  kind: sinkhole
-  score: 2500
-  x: 0.462
-  y: 0.172
-- id: pops
-  name: Balloon pops
-  kind: pop
-  score: 250
-  x: 0.44
-  y: 0.339
-- id: paul_bunyan
-  name: Paul Bunyan lane
-  kind: lane
-  score: 5000
-  x: 0.475
-  y: 0.409
-- id: dam_standups
-  name: Barrens dam standups
-  kind: standup
-  score: 1000
-  x: 0.372
-  y: 0.45
-- id: clubhouse_scoop
-  name: Clubhouse scoop
-  kind: scoop
-  score: 2500
-  x: 0.387
-  y: 0.533
-- id: derry_high
-  name: Derry High standup
-  kind: standup
-  score: 1000
-  x: 0.434
-  y: 0.613
-- id: bev_standup
-  name: Bev's standup
-  kind: standup
-  score: 1000
-  x: 0.114
-  y: 0.353
+  y: 0.448
 - id: skill_rollover
   name: SKILL rollover
   kind: rollover
   score: 1000
-  x: 0.143
-  y: 0.411
-- id: orbit
-  name: Left orbit
+  x: 0.144
+  y: 0.413
+- id: bev_ramp
+  name: Bev's ramp
+  kind: ramp
+  score: 5000
+  x: 0.183
+  y: 0.384
+- id: bev_sink_l
+  name: Bev's ramp left standup
+  kind: standup
+  score: 1000
+  x: 0.16
+  y: 0.401
+- id: bev_sink_r
+  name: Bev's ramp right standup
+  kind: standup
+  score: 1000
+  x: 0.21
+  y: 0.37
+- id: bev_postcard
+  name: Bev's side standup (postcard)
+  kind: standup
+  score: 1500
+  x: 0.162
+  y: 0.314
+- id: outer_orbit
+  name: Outer orbit
   kind: orbit
   score: 3000
+  x: 0.132
+  y: 0.409
+- id: juniper_rollover
+  name: Outer orbit left rollover (Juniper Hill)
+  kind: rollover
+  score: 1000
   x: 0.068
-  y: 0.267
+  y: 0.232
+- id: kissing_bridge
+  name: Outer orbit inner entrance (Kissing Bridge)
+  kind: lane
+  score: 2500
+  x: 0.194
+  y: 0.343
+- id: inner_orbit
+  name: Inner orbit
+  kind: orbit
+  score: 3000
+  x: 0.219
+  y: 0.316
+- id: captive_ball
+  name: Captive ball
+  kind: captive
+  score: 2000
+  x: 0.251
+  y: 0.294
+- id: captive_standup
+  name: Captive ball back standup
+  kind: standup
+  score: 1500
+  x: 0.251
+  y: 0.248
+- id: center_ramp
+  name: Center ramp (Neibolt)
+  kind: ramp
+  score: 5000
+  x: 0.29
+  y: 0.322
+- id: pennywise_lock
+  name: Neibolt front door hole (Pennywise lock)
+  kind: sinkhole
+  score: 5000
+  x: 0.29
+  y: 0.141
+- id: spinner
+  name: Spinner
+  kind: spinner
+  score: 100
+  x: 0.35
+  y: 0.3
+- id: right_ramp
+  name: Right ramp
+  kind: ramp
+  score: 5000
+  x: 0.393
+  y: 0.388
+- id: clubhouse_path
+  name: Clubhouse secret path
+  kind: lane
+  score: 5000
+  x: 0.45
+  y: 0.52
+- id: clubhouse_lock
+  name: Clubhouse lock
+  kind: saucer
+  score: 2500
+  x: 0.485
+  y: 0.46
 - id: sewer_pipes
   name: Sewer pipes
   kind: target
@@ -150,10 +156,6 @@ components:
   score: 10
   x: 0.124
   y: 0.778
-- id: captive_ball
-  name: Captive ball
-  kind: captive
-  score: 2000
 logic:
   georgie:
     light_when:
@@ -175,24 +177,16 @@ logic:
       say: Bill joins the Losers' Club
   the_leper:
     light_when:
-      hits:
-      - door_l
-      - door_c
-      - door_r
-      count: 3
-    start: neibolt_saucer
+      hits: center_ramp
+      count: 2
+    start: center_ramp
     timer: 45
     extra_time:
-      neibolt_well: 10
+      inner_orbit: 8
     steps:
-    - text: Hit the lit door (center)
-      hits: door_c
-      score: 75000
-    - text: Hit the lit door (left)
-      hits: door_l
-      score: 100000
-    - text: Hit the lit door (right)
-      hits: door_r
+    - text: 'Get past the Leper: center ramp'
+      hits: center_ramp
+      count: 3
       score: 150000
     complete:
       score: 500000
@@ -201,49 +195,74 @@ logic:
       say: Eddie joins the Losers' Club
   hurry_henry:
     light_when:
-      hits: derry_high
+      hits: juniper_rollover
       count: 3
-    start: juniper_scoop
+    start: outer_orbit
     timer: 30
     hurry:
       from: 2000000
       to: 250000
     steps:
-    - text: Shoot Juniper Hill before Henry catches you
-      hits: juniper_scoop
+    - text: 'Outrun Henry: make the orbit again to reach the clubhouse'
+      hits:
+      - outer_orbit
+      - kissing_bridge
       score: hurry
     complete:
-      score: 500000
-      add:
-        losers: 1
-      say: Mike joins the Losers' Club
-  dam_builder:
+      score: 250000
+      say: Safe in the clubhouse. Henry can't follow
+  library_stacks:
     light_when:
-      hits: dam_standups
-      count: 3
-    start: clubhouse_scoop
+      hits: spinner
+      count: 20
+    start: inner_orbit
+    timer: 60
     steps:
-    - text: Raise the water on the dam
-      hits: dam_standups
-      count: 4
-      score: 100000
-    - text: Collect at the clubhouse
-      hits: clubhouse_scoop
-      score: 300000
+    - text: 'Read the pages: spin the spinner'
+      hits: spinner
+      count: 15
+      score: 10000
+    - text: 'Run the stacks: inner orbit'
+      hits: inner_orbit
+      count: 3
+      score: 150000
     complete:
       score: 500000
       add:
         losers: 1
       say: Ben joins the Losers' Club
+  captive_bolt:
+    light_when:
+      hits: captive_standup
+      count: 2
+    start: captive_ball
+    timer: 45
+    steps:
+    - text: 'Charge the bolt: captive ball'
+      hits: captive_ball
+      count: 4
+      score: 100000
+    - text: 'Open the sheep pen: back standup'
+      hits: captive_standup
+      score: 300000
+    complete:
+      score: 500000
+      add:
+        losers: 1
+      say: Mike joins the Losers' Club
   clean_the_bathroom:
     light_when:
-      hits: bev_standup
-      count: 2
-    start: bev_standup
+      hits:
+      - bev_sink_l
+      - bev_sink_r
+      count: 3
+    start: bev_ramp
     timer: 60
     steps:
-    - text: Clean the 6 red lights on Bev's standup
-      hits: bev_standup
+    - text: Clean the 6 red lights on the sink standups
+      hits:
+      - bev_sink_l
+      - bev_sink_r
       count: 6
       score: 150000
     complete:
@@ -251,16 +270,23 @@ logic:
       add:
         losers: 1
       say: Bev joins the Losers' Club
-  paul_bunyan:
+    extra_time:
+      bev_postcard: 8
+  clubhouse_hammock:
     light_when:
-      hits: pops
-      count: 10
-    start: paul_bunyan
+      hits: kissing_bridge
+      count: 2
+    start: clubhouse_path
     steps:
-    - text: Hit the Paul Bunyan lane while he chases
-      hits: paul_bunyan
+    - text: 'Richie''s mouth: clubhouse flipper shots'
+      hits:
+      - bev_postcard
+      - kissing_bridge
       count: 3
       score: 150000
+    - text: 'Back through the hatch: secret path'
+      hits: clubhouse_path
+      score: 300000
     complete:
       score: 500000
       add:
@@ -268,50 +294,54 @@ logic:
       say: Richie joins the Losers' Club
   quarry_jump:
     light_when:
-      hits: quarry_ramp
+      hits: right_ramp
       count: 2
-    start: quarry_sinkhole
+    start: lit
     steps:
-    - text: Jump the quarry ramp
-      hits: quarry_ramp
-      count: 4
+    - text: 'Work up the nerve: right ramp'
+      hits: right_ramp
+      count: 3
       score: 125000
+    - text: Jump! Right ramp
+      hits: right_ramp
+      score: 500000
     complete:
       score: 500000
       add:
         losers: 1
       say: Stan joins the Losers' Club
-  paul_bunyan_multiball:
+  pennywise_battle:
     light_when:
-      hits: paul_bunyan
-      count: 2
-    start: paul_bunyan
+      hits: pennywise_lock
+      count: 3
+    start: lit
     balls: 3
     repeat: true
     steps:
-    - text: 'Jackpots: quarry ramp or Neibolt doors'
+    - text: 'Jackpots: any ramp'
       hits:
-      - quarry_ramp
-      - door_l
-      - door_c
-      - door_r
+      - bev_ramp
+      - center_ramp
+      - right_ramp
       count: 3
       score: 250000
-    - text: 'Super jackpot: Paul Bunyan'
-      hits: paul_bunyan
+    - text: 'Super jackpot: into his mouth'
+      hits: pennywise_lock
       score: 1000000
     complete:
       say: Jackpots relit
-  neibolt_multiball:
+  hideout_multiball:
     light_when:
-      hits: neibolt_well
+      hits: clubhouse_path
       count: 2
-    start: neibolt_saucer
+    start: clubhouse_lock
     balls: 2
     repeat: true
     steps:
-    - text: Jackpot at the well
-      hits: neibolt_well
+    - text: 'Jackpot: outer orbit or Kissing Bridge'
+      hits:
+      - outer_orbit
+      - kissing_bridge
       count: 2
       score: 300000
   sewer:
@@ -330,7 +360,7 @@ logic:
       count: 3
       score: 300000
     complete:
-      say: Extra ball lit at Derry High
+      say: Extra ball lit at the captive ball
   skill_shot:
     start: ball_start
     timer: 5
@@ -348,8 +378,11 @@ logic:
     start: witcham_drain
     balls: 2
     steps:
-    - text: Make It small with Paul Bunyan
-      hits: paul_bunyan
+    - text: 'Make It small: all three ramps'
+      hits:
+      - bev_ramp
+      - center_ramp
+      - right_ramp
       count: 3
       score: 1000000
     - text: Finish It against the spider
@@ -373,6 +406,6 @@ logic:
     - name: Captive orbit bonus
       hits:
       - captive_ball
-      - orbit
+      - inner_orbit
       within: 2
       score: 150000
