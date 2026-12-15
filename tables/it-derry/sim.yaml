@@ -16,32 +16,32 @@ components:
   name: Witcham 3-bank
   kind: drop
   score: 500
-  x: 0.107
-  y: 0.568
+  x: 0.089
+  y: 0.543
 - id: red_gate
   name: Red gate
   kind: gate
   score: 1000
-  x: 0.099
-  y: 0.557
+  x: 0.082
+  y: 0.527
 - id: witcham_drain
   name: Witcham St drain
   kind: sinkhole
   score: 2500
-  x: 0.088
-  y: 0.568
+  x: 0.069
+  y: 0.543
 - id: paper_boat
   name: Paper boat
   kind: toy
   score: 2000
-  x: 0.119
-  y: 0.428
+  x: 0.1
+  y: 0.458
 - id: skill_rollover
   name: SKILL rollover
   kind: rollover
   score: 1000
-  x: 0.144
-  y: 0.395
+  x: 0.125
+  y: 0.456
 - id: bev_ramp
   name: Bev's ramp
   kind: ramp
