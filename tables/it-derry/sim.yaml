@@ -8,154 +8,154 @@ settings:
   stack_locations: false
   crop:
   - 0.041
-  - 0.098
+  - 0.093
   - 0.504
-  - 0.963
+  - 0.961
 components:
 - id: witcham_bank
   name: Witcham 3-bank
   kind: drop
   score: 500
   x: 0.107
-  y: 0.594
+  y: 0.568
 - id: red_gate
   name: Red gate
   kind: gate
   score: 1000
   x: 0.099
-  y: 0.582
+  y: 0.557
 - id: witcham_drain
   name: Witcham St drain
   kind: sinkhole
   score: 2500
   x: 0.088
-  y: 0.594
+  y: 0.568
 - id: paper_boat
   name: Paper boat
   kind: toy
   score: 2000
   x: 0.119
-  y: 0.448
+  y: 0.428
 - id: skill_rollover
   name: SKILL rollover
   kind: rollover
   score: 1000
   x: 0.144
-  y: 0.413
+  y: 0.395
 - id: bev_ramp
   name: Bev's ramp
   kind: ramp
   score: 5000
   x: 0.176
-  y: 0.438
+  y: 0.419
 - id: bev_sink_l
   name: Bev's ramp left standup
   kind: standup
   score: 1000
   x: 0.151
-  y: 0.452
+  y: 0.432
 - id: bev_sink_r
   name: Bev's ramp right standup
   kind: standup
   score: 1000
   x: 0.208
-  y: 0.411
+  y: 0.393
 - id: bev_postcard
   name: Bev's side standup (postcard)
   kind: standup
   score: 1500
   x: 0.164
-  y: 0.331
+  y: 0.317
 - id: outer_orbit
   name: Outer orbit
   kind: orbit
   score: 3000
   x: 0.105
-  y: 0.458
+  y: 0.438
 - id: juniper_rollover
   name: Outer orbit left rollover (Juniper Hill)
   kind: rollover
   score: 1000
   x: 0.069
-  y: 0.213
+  y: 0.204
 - id: kissing_bridge
   name: Outer orbit inner entrance (Kissing Bridge)
   kind: lane
   score: 2500
   x: 0.178
-  y: 0.362
+  y: 0.346
 - id: inner_orbit
   name: Inner orbit
   kind: orbit
   score: 3000
   x: 0.189
-  y: 0.32
+  y: 0.306
 - id: captive_ball
   name: Captive ball
   kind: captive
   score: 2000
   x: 0.25
-  y: 0.307
+  y: 0.294
 - id: captive_standup
   name: Captive ball back standup
   kind: standup
   score: 1500
   x: 0.26
-  y: 0.207
+  y: 0.198
 - id: center_ramp
   name: Center ramp (Neibolt)
   kind: ramp
   score: 5000
   x: 0.295
-  y: 0.331
+  y: 0.317
 - id: pennywise_lock
   name: Neibolt front door hole (Pennywise lock)
   kind: sinkhole
   score: 5000
   x: 0.295
-  y: 0.12
+  y: 0.115
 - id: spinner
   name: Spinner
   kind: spinner
   score: 100
   x: 0.345
-  y: 0.3
+  y: 0.287
 - id: right_ramp
   name: Right ramp
   kind: ramp
   score: 5000
   x: 0.393
-  y: 0.374
+  y: 0.358
 - id: clubhouse_path
   name: Clubhouse secret path
   kind: lane
   score: 5000
   x: 0.457
-  y: 0.561
+  y: 0.536
 - id: clubhouse_lock
   name: Clubhouse lock
   kind: saucer
   score: 2500
   x: 0.494
-  y: 0.506
+  y: 0.484
 - id: sewer_pipes
   name: Sewer pipes
   kind: target
   score: 1000
   x: 0.223
-  y: 0.639
+  y: 0.611
 - id: sewer_spider
   name: Spider
   kind: toy
   score: 5000
   x: 0.27
-  y: 0.583
+  y: 0.557
 - id: slings
   name: Slings
   kind: sling
   score: 10
-  x: 0.124
-  y: 0.778
+  x: 0.132
+  y: 0.705
 logic:
   georgie:
     light_when:
