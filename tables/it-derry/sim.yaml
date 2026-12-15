@@ -112,8 +112,8 @@ components:
   name: Neibolt front door hole (Pennywise lock)
   kind: sinkhole
   score: 5000
-  x: 0.292
-  y: 0.13
+  x: 0.295
+  y: 0.12
 - id: spinner
   name: Spinner
   kind: spinner
