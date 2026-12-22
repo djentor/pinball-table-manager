@@ -1,21 +1,21 @@
 notes:
   - id: n-c6e-fears
-    title: Concept 6F, fears layout as a town diorama
+    title: Concept 6G, fears layout as a town diorama
     table: it-derry
     tags:
       - layout
       - fears
     created: '2026-12-21'
-    updated: '2026-12-21'
+    updated: '2026-12-22'
     body: |-
-      Playfield version built from the Fears note (6E reviewed at diorama scale). Sketch: tables/it-derry/media/c6f-fears-diorama.png (clean map for renders: c6f-playfield-map-clean.png). Gemini prompt and scripts are in IT/IT-Derry-Playfield (c6f.py, gemini-prompt-full-playfield.md).
+      Playfield version built from the Fears note (6E reviewed at diorama scale, 6G adds the pop and drop target lock by the upper flipper). Sketch: tables/it-derry/media/c6g-fears-diorama.png (clean map for renders: c6g-playfield-map-clean.png). Gemini prompt and scripts are in IT/IT-Derry-Playfield (c6g.py, gemini-prompt-full-playfield.md).
 
       Every fear is a scaled-down building or statue; scenes inside show through cutaways or floor windows. No playfield inserts in the art.
       - Bill: Witcham drain. Mirror-finish 3-bank is the hall of mirrors (one drop hides Dean), then Georgie's boat down the drain.
       - Bev: apartment and ramp as built. The three standups are the bathroom stall (red fills in, hit to wash it out).
       - Richie: Bassey Park. Paul Bunyan with his own lane between his boots (right flipper, magnet lock, pike knocks it out), Kissing Bridge over the right ramp's wire return with a 3-ball lock inside, balloon pops at the ramp.
       - Eddie: Keene's Pharmacy built over the spinner lane. Trapdoor in the lane drops the ball into the basement (under-playfield subway to a scoop or VUK); a clear floor window in front shows the leper. Spinner is his inhaler.
-      - Ben: the clubhouse at the upper flipper's secret path exit, built as a dirt cutaway with locked balls under the hatch. Bev's ramp shot digs him out.
+      - Ben: the clubhouse hatch at the bottom of the upper flipper's secret path. New standard pop bumper just below the upper flipper (balloon cap), with the wire return passing over it. A single drop target across the path mouth is the hatch door and the lock: knock it down, the ball climbs the path, the target resets behind it and the ball rolls back to rest on it. Drop it again to release (shot or knockdown coil). Holds one ball.
       - Mike: Derry library in the top left corner, its glass corridor bridges the outer orbit. Juniper Hill rollover lets Henry out.
       - Stan: captive ball lane ends in his father's open-front study; the standup is the flute woman painting. Strict shot order mode. (Tub dropped, didn't fit.)
       - Neibolt stays the Pennywise battle that all seven unlock.
