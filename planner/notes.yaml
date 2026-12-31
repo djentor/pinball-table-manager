@@ -200,3 +200,12 @@ notes:
     tags: []
     created: '2026-12-21'
     updated: '2026-12-21'
+  - id: n-mybuwbcmcy1
+    title: Lift ramp diverter
+    body: >-
+      Ramp that is up and opens the orbit, but when down the underside has a diverter that sends the
+      ball to the outer orbit
+    table: it-derry
+    tags: []
+    created: '2026-12-31'
+    updated: '2026-12-31'
